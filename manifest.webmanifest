@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "KÔRÔ FINANCE",
+  "short_name": "KÔRÔ",
+  "description": "Le financement des ambitions.",
+  "lang": "fr-CI",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F3ED",
+  "theme_color": "#142E35",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}

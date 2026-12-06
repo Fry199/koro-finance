@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#142E35">
+  <meta name="description" content="KÔRÔ FINANCE — Le financement des ambitions.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="KÔRÔ FINANCE">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>KÔRÔ FINANCE</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="KÔRÔ FINANCE accueil">
+      <span class="brand-mark">K</span>
+      <span><strong>KÔRÔ FINANCE</strong><small>Le financement des ambitions.</small></span>
+    </a>
+    <button class="menu-button" id="menuButton" aria-label="Ouvrir le menu">☰</button>
+    <nav id="mainNav">
+      <a href="#accueil">Accueil</a><a href="#solutions">Nos solutions</a><a href="#projets">Projets</a>
+      <a href="#soumettre">Soumettre un projet</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="demo-notice"><span class="dot"></span> VERSION DE DÉMONSTRATION — aucune collecte ni transaction réelle</div>
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow">LA FINANCE PARTICIPATIVE, AUTREMENT</p>
+        <h1>Ensemble, donnons vie<br>aux <em>ambitions.</em></h1>
+        <p class="intro">KÔRÔ FINANCE rapproche les porteurs de projets et les personnes qui souhaitent soutenir les initiatives qui font avancer nos communautés.</p>
+        <div class="hero-actions"><a class="btn gold" href="#projets">Découvrir les projets</a><a class="btn outline" href="#soumettre">Présenter mon projet</a></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="coin"><span>KÔRÔ</span><b>✦</b><small>FINANCE</small></div>
+        <div class="floating-card"><span class="mini-label">NOTRE AMBITION</span><strong>Des idées.<br>Des moyens.<br>Un avenir.</strong></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>Transparence</strong><span>Des projets présentés clairement</span></div>
+      <div><strong>Communauté</strong><span>La force de l'engagement collectif</span></div>
+      <div><strong>Responsabilité</strong><span>Un cadre sécurisé et encadré</span></div>
+    </section>
+
+    <section class="section" id="solutions">
+      <div class="section-heading"><p class="eyebrow">TROIS PÔLES COMPLÉMENTAIRES</p><h2>Une solution pour chaque ambition</h2><p>Des mécanismes distincts, conçus pour répondre à différents besoins de financement.</p></div>
+      <div class="solution-grid">
+        <article class="solution-card"><div class="solution-icon">♡</div><p class="card-kicker">SOLIDARITÉ</p><h3>KÔRÔ DON</h3><p>Le soutien volontaire à des causes, projets communautaires et initiatives solidaires.</p><span class="tag">Dons</span></article>
+        <article class="solution-card featured"><div class="solution-icon">↗</div><p class="card-kicker">ACCOMPAGNEMENT</p><h3>KÔRÔ PRÊT</h3><p>Une orientation vers des solutions de financement remboursable, avec des partenaires habilités.</p><span class="tag">Financement encadré</span></article>
+        <article class="solution-card"><div class="solution-icon">⌂</div><p class="card-kicker">DÉVELOPPEMENT</p><h3>KÔRÔ CAPITAL</h3><p>La mise en relation autour d'opportunités d'investissement dans le respect du cadre applicable.</p><span class="tag">Investissement encadré</span></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projets">
+      <div class="section-heading row-heading"><div><p class="eyebrow">À DÉCOUVRIR</p><h2>Projets en vitrine</h2><p>Exemples fictifs pour présenter le fonctionnement de la plateforme.</p></div><span class="demo-pill">EXEMPLES</span></div>
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card"><div class="project-visual visual-one"><span>AGRO</span></div><div class="project-body"><span class="category">AGRICULTURE · KÔRÔ DON</span><h3>Jardin communautaire</h3><p>Créer un espace maraîcher pour approvisionner le quartier et former des jeunes.</p><div class="progress"><span style="width:64%"></span></div><div class="project-meta"><b>64 %</b><span>Objectif fictif : 2 000 000 FCFA</span></div></div></article>
+        <article class="project-card"><div class="project-visual visual-two"><span>ARTISANAT</span></div><div class="project-body"><span class="category">ARTISANAT · KÔRÔ PRÊT</span><h3>Atelier de couture</h3><p>Équiper un atelier de production et développer une activité locale.</p><div class="progress"><span style="width:42%"></span></div><div class="project-meta"><b>42 %</b><span>Objectif fictif : 3 500 000 FCFA</span></div></div></article>
+        <article class="project-card"><div class="project-visual visual-three"><span>ÉDUCATION</span></div><div class="project-body"><span class="category">ÉDUCATION · KÔRÔ DON</span><h3>Bibliothèque de proximité</h3><p>Aménager un lieu de lecture et d'apprentissage accessible aux enfants.</p><div class="progress"><span style="width:78%"></span></div><div class="project-meta"><b>78 %</b><span>Objectif fictif : 1 200 000 FCFA</span></div></div></article>
+      </div>
+      <div class="empty-projects" id="emptyProjects" hidden>Aucun projet ajouté pour le moment.</div>
+    </section>
+
+    <section class="submit-section" id="soumettre">
+      <div><p class="eyebrow">VOTRE IDÉE MÉRITE D'ÊTRE PRÉSENTÉE</p><h2>Vous avez un projet ?</h2><p>Présentez-le dans cet espace de démonstration. Votre saisie restera uniquement sur cet appareil.</p></div>
+      <form id="projectForm">
+        <label>Nom du projet<input name="name" required maxlength="80" placeholder="Ex. : Atelier de transformation"></label>
+        <label>Votre nom<input name="owner" required maxlength="80" placeholder="Nom du porteur"></label>
+        <label>Pôle<select name="pole"><option>KÔRÔ DON</option><option>KÔRÔ PRÊT</option><option>KÔRÔ CAPITAL</option></select></label>
+        <label>Description<textarea name="description" required maxlength="500" rows="3" placeholder="Décrivez brièvement votre initiative"></textarea></label>
+        <button class="btn gold full" type="submit">Enregistrer ma présentation</button>
+        <p class="form-note" id="formNote" aria-live="polite">Démo : cette présentation n'est pas envoyée à une équipe.</p>
+      </form>
+    </section>
+
+    <section class="legal-note">
+      <strong>Information importante</strong>
+      <p>Cette maquette est une démonstration non opérationnelle. Elle ne permet ni de collecter, conserver ou transférer de l'argent, ni d'accorder des prêts, ni de proposer des titres ou investissements. Toute activité de ce type devra être étudiée et mise en œuvre uniquement après validation juridique et réglementaire en Côte d'Ivoire, avec les agréments et partenaires habilités requis.</p>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand"><span class="brand-mark">K</span><div><strong>KÔRÔ FINANCE</strong><small>Le financement des ambitions.</small></div></div><p>Conçu par <strong>TIEHE WILFRIED MICKAEL ANGE</strong></p><small>© <span id="year"></span> KÔRÔ FINANCE · Prototype de présentation</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
